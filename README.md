@@ -1,5 +1,6 @@
 # Sometimes solutions are overengineered and overpriced
 
+![Alt text](/blob/main/images/ansichts.jpg?raw=true "Ansicht")
 ***ansichts.jpg
 
 No AI was used for writing this blog. Enjoy a humanly engineered piece in bad English.
