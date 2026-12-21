@@ -42,7 +42,7 @@ Battery is a 103450 with 2500 mAh. Mine has a protection circuit build in, so th
 
 Configure the step up board to 5 V, check it twice. It connects to the Zeros 5 V pin.
 
-The case is designed with OpenScad [RewePfandDisplay.scad](case/RewePfandDisplay.scad), STL is in [RewePfandDisplay.stl](RewePfandDisplay.stl). It needs 4 M3x16 screws, washers and nuts (I used nylon ones).
+The case is designed with OpenScad [RewePfandDisplay.scad](case/RewePfandDisplay.scad), STL is in [RewePfandDisplay.stl](case/RewePfandDisplay.stl). It needs 4 M3x16 screws, washers and nuts (I used nylon ones).
 
 # the software
 
