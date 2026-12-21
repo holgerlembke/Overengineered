@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <title>Rewe Pfandrückgabe</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="index.css">
+        <script type="text/javascript" src="index.js"></script>
+        <script type="text/javascript" src="paho-mqtt.js"></script>
+    </head>
+
+    <body>
+        <div class="container">
+            <div class="main">
+                <div><img src="tasche.gif" height="100"></div>
+                <div onclick="main.clicktasche(-1);" class="zeiger">⯇</div>
+                <div id="counttasche">0</div>
+                <div onclick="main.clicktasche(+1);" class="zeiger">⯈</div>
+                <div><img src="doseflasche.gif" height="100"></div>
+                <div onclick="main.clickflasche(-1);" class="zeiger">⯇</div>
+                <div id="countflasche">0</div>
+                <div onclick="main.clickflasche(+1);" class="zeiger">⯈</div>
+            </div>
+        </div>  
+    </body>
+
+</html>

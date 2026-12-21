@@ -1,0 +1,10 @@
+
+.vscode
+# life is hard
+*.cmd
+# fotos
+PXL_*.*
+*.png
+# Arduino-IDE-Stuff
+RewePfand/build
+
