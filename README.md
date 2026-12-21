@@ -1,7 +1,6 @@
 # Sometimes solutions are overengineered and overpriced
 
 ![Alt text](/images/ansichts.jpg?raw=true "Ansicht")
-***ansichts.jpg
 
 No AI was used for writing this blog. Enjoy a humanly engineered piece in bad English.
 
@@ -19,23 +18,23 @@ It is a simple project.
 
 I want to have a solution that does it with WiFi, uses NO energy in stand-by-mode and has auto-turn-off. So we end with this:
 
-***plan-overviews.jpg
+![Alt text](/images/plan-overviews.jpg?raw=true "Ansicht")
 
 # the hardware
 
 Charge+Protect, Step-Up, ESP32-S3 zero and WeAct 4.2" e-paper are jelly bean components. The switch is a simple circuit:
 
-***plan-schalterS.jpg
+![Alt text](/images/plan-schalters.jpg?raw=true "Ansicht")
 
 A MOSFET is used as a power switch. It is turned on by a push button. The ESP32 boots and first thing it does is to pull the transistor high. Now the switch can be released.
 
 It is build with a standard p-channel MOSFET, a NPN transistor and two resistors (100k, 10k). The first suitable MOSFET I found in my drawer was a IRF9540, transistor is a BC547. Resistor values are uncritical, 100k or higher is ok, for 10k almost everything goes.
 
-***schalters.jpg
+![Alt text](/images/schalters.jpg?raw=true "Ansicht")
 
 Wiring up the components is straight forward following the overview plan. GPIO assignment is documented within the source code of ***30gfx.ino. The switch used GPIO7.
 
-***innens.jpg
+![Alt text](/images/innens.jpg?raw=true "Ansicht")
 
 It is a rats nest of wires. JST male/female connectors are used for battery connection (2-pin) (not shown, hidden behind e-paper board) and to connect the switch/step up with the ESP32 S3 Zero (3-pin). Everything is shrink tubed (I love it!), protected with kapton tape (Not so much love.) and glued in place with "Uhu Ultra Montagekleber" (I love it very much!).
 
@@ -53,7 +52,7 @@ Web stuff is in ***Rewe\Pfand. You need to change the MQTT broker ip in ***index
 
 The Arduino project is in ***RewePfand. It is well documented with real comments. Only thing you need to do is install the needed libraries.
 
-***ansichts.jpg
+![Alt text](/images/ansichts.jpg?raw=true "Ansicht")
 
 That is it.
 
