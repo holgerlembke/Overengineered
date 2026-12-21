@@ -18,23 +18,23 @@ It is a simple project.
 
 I want to have a solution that does it with WiFi, uses NO energy in stand-by-mode and has auto-turn-off. So we end with this:
 
-![Alt text](/images/plan-overviews.jpg?raw=true "Ansicht")
+![Alt text](/images/plan-overviews.jpg?raw=true "Übersicht")
 
 # the hardware
 
 Charge+Protect, Step-Up, ESP32-S3 zero and WeAct 4.2" e-paper are jelly bean components. The switch is a simple circuit:
 
-![Alt text](/images/plan-schalters.jpg?raw=true "Ansicht")
+![Alt text](/images/plan-schalters.jpg?raw=true "Schalter")
 
 A MOSFET is used as a power switch. It is turned on by a push button. The ESP32 boots and first thing it does is to pull the transistor high. Now the switch can be released.
 
 It is build with a standard p-channel MOSFET, a NPN transistor and two resistors (100k, 10k). The first suitable MOSFET I found in my drawer was a IRF9540, transistor is a BC547. Resistor values are uncritical, 100k or higher is ok, for 10k almost everything goes.
 
-![Alt text](/images/schalters.jpg?raw=true "Ansicht")
+![Alt text](/images/schalters.jpg?raw=true "Schalter")
 
 Wiring up the components is straight forward following the overview plan. GPIO assignment is documented within the source code of [30gfx.ino](RewePfand/30gfx.ino). The switch uses GPIO7.
 
-![Alt text](/images/innens.jpg?raw=true "Ansicht")
+![Alt text](/images/innens.jpg?raw=true "Innen")
 
 It is a rats nest of wires. JST male/female connectors are used for battery connection (2-pin) (not shown, hidden behind e-paper board) and to connect the switch/step up with the ESP32 S3 Zero (3-pin). Everything is shrink tubed (I love it!), protected with kapton tape (Not so much love.) and glued in place with "Uhu Ultra Montagekleber" (I love it very much!).
 
