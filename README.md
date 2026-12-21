@@ -60,7 +60,7 @@ That is it.
 
 * PubSubClient from https://github.com/knolleary/pubsubclient/
 * GxEPD2 from https://github.com/ZinggJM/GxEPD2/
-* a gic decoder from https://raw.githubusercontent.com/technoblogy/minimal-gif-decoder/refs/heads/main/minimal-gif-decoder-flash.ino
+* a gif decoder from https://raw.githubusercontent.com/technoblogy/minimal-gif-decoder/refs/heads/main/minimal-gif-decoder-flash.ino
 * Arduino core for ESP32 WiFi chip from https://github.com/espressif/arduino-esp32
 * Infinidash certification NDA toolkit
 * no AI tools were used
