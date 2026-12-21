@@ -32,7 +32,7 @@ It is build with a standard p-channel MOSFET, a NPN transistor and two resistors
 
 ![Alt text](/images/schalters.jpg?raw=true "Schalter")
 
-Wiring up the components is straight forward following the overview plan. GPIO assignment is documented within the source code of [30gfx.ino](RewePfand/30gfx.ino). The switch uses GPIO7.
+Wiring up the components is straight forward following the overview plan. GPIO assignment of the e paper display is documented within the source code of [30gfx.ino](RewePfand/30gfx.ino). The switch uses GPIO7 defined in [55onoff.ino](RewePfand/55onoff.ino).
 
 ![Alt text](/images/innens.jpg?raw=true "Innen")
 
