@@ -32,7 +32,7 @@ It is build with a standard p-channel MOSFET, a NPN transistor and two resistors
 
 ![Alt text](/images/schalters.jpg?raw=true "Ansicht")
 
-Wiring up the components is straight forward following the overview plan. GPIO assignment is documented within the source code of ***30gfx.ino. The switch used GPIO7.
+Wiring up the components is straight forward following the overview plan. GPIO assignment is documented within the source code of [30gfx.ino](RewePfand/30gfx.ino). The switch used GPIO7.
 
 ![Alt text](/images/innens.jpg?raw=true "Ansicht")
 
