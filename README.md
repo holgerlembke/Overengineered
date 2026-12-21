@@ -2,7 +2,7 @@
 
 ![Alt text](/images/ansichts.jpg?raw=true "Ansicht")
 
-No AI was used for writing this blog. Enjoy a humanly engineered piece in bad English.
+No AI was used for writing this text. Enjoy a humanly engineered piece in bad English.
 
 Every once in a while I get a delivery from Rewe, an online grocery shopping service. They pick up my deposit bottles & cans and their deposit bags (They deliver goods in bags that are multi use and very sturdy. A bag costs 0,50 € deposit, for that it is a steal.).
 
