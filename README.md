@@ -32,7 +32,7 @@ It is build with a standard p-channel MOSFET, a NPN transistor and two resistors
 
 ![Alt text](/images/schalters.jpg?raw=true "Ansicht")
 
-Wiring up the components is straight forward following the overview plan. GPIO assignment is documented within the source code of [30gfx.ino](RewePfand/30gfx.ino). The switch used GPIO7.
+Wiring up the components is straight forward following the overview plan. GPIO assignment is documented within the source code of [30gfx.ino](RewePfand/30gfx.ino). The switch uses GPIO7.
 
 ![Alt text](/images/innens.jpg?raw=true "Ansicht")
 
@@ -42,15 +42,15 @@ Battery is a 103450 with 2500 mAh. Mine has a protection circuit build in, so th
 
 Configure the step up board to 5 V, check it twice. It connects to the Zeros 5 V pin.
 
-The case is designed with OpenScad (***RewePfandDisplay.scad), STL is in ***RewePfandDisplay.stl. It needs 4 M3x16 screws, washers and nuts (I used nylon ones).
+The case is designed with OpenScad [RewePfandDisplay.scad](case/RewePfandDisplay.scad), STL is in [RewePfandDisplay.stl](RewePfandDisplay.stl). It needs 4 M3x16 screws, washers and nuts (I used nylon ones).
 
 # the software
 
 I assume you have the Arduino IDE environment, a web server and a MQTT broker running. 
 
-Web stuff is in ***Rewe\Pfand. You need to change the MQTT broker ip in ***index.js.
+Web stuff is in [Rewe/Pfand](Rewe/Pfand). You need to change the MQTT broker ip in [Rewe/Pfand/index.js](Rewe/Pfand/index.js).
 
-The Arduino project is in ***RewePfand. It is well documented with real comments. Only thing you need to do is install the needed libraries.
+The Arduino project is in [RewePfand](RewePfand). It is well documented with real comments. Only thing you need to do is install the needed libraries.
 
 ![Alt text](/images/ansichts.jpg?raw=true "Ansicht")
 
